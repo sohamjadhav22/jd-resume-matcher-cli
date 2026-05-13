@@ -1,0 +1,28 @@
+[project]
+name = "jd-resume-matcher-cli"
+version = "0.1.0"
+description = "CLI to summarize resume PDFs with OpenRouter."
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.0.0",
+    "openai>=2.28.0",
+    "pdfplumber>=0.11.0",
+    "python-dotenv>=1.2.2",
+]
+
+[project.scripts]
+resume-summary = "main:main"
+
+[tool.setuptools]
+py-modules = [
+    "ingest_jds",
+    "ingest_resumes",
+    "init_chroma",
+    "main",
+    "match_resumes",
+    "search_resumes",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

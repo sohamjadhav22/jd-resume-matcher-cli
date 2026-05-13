@@ -1,0 +1,36 @@
+{
+  "query": "Java backend developer Spring Boot REST API SQL Docker",
+  "location": "Pune",
+  "matches": [
+    {
+      "id": "om-kinge-resume",
+      "name": "Om Kinge",
+      "score": 0.5519388968707043,
+      "city": "Pune"
+    },
+    {
+      "id": "tejas-dilip-jadhav",
+      "name": "TEJAS JADHAV",
+      "score": 0.5471529400131508,
+      "city": "Pune"
+    },
+    {
+      "id": "om-kinge",
+      "name": "Om Kinge",
+      "score": 0.5352617524525549,
+      "city": "Pune"
+    },
+    {
+      "id": "atharva-resume",
+      "name": "Atharva Rajesh Thakare",
+      "score": 0.5313224098373915,
+      "city": "Pune"
+    },
+    {
+      "id": "prasad-deore",
+      "name": "Prasad Deore",
+      "score": 0.5229920583663717,
+      "city": "Pune"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+resume-summary = main:main

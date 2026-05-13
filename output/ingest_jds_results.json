@@ -1,0 +1,24 @@
+{
+  "collection": "job_descriptions",
+  "stored_records": 25,
+  "processed_records": 25,
+  "skipped_files": [
+    {
+      "file_name": "Business Analyst 2.docx",
+      "reason": "Failed to read DOCX 'data\\jds\\Business Analyst 2.docx': File is not a zip file"
+    },
+    {
+      "file_name": "Implementation Engineer I.docx",
+      "reason": "Failed to read DOCX 'data\\jds\\Implementation Engineer I.docx': File is not a zip file"
+    }
+  ],
+  "sample_record": {
+    "id": "application-engineer-i-ps-1",
+    "metadata": {
+      "title": "Application Engineer I Location: Pune, India Experience: 0 \u2013 3 years",
+      "file_name": "Application Engineer I_PS (1).docx",
+      "source_path": "D:\\jd-resume-matcher-cli\\data\\jds\\Application Engineer I_PS (1).docx"
+    },
+    "document_preview": "Application Engineer I Location: Pune, India Experience: 0 \u2013 3 years Business Unit: PS (Payment services) Job Role: Appl"
+  }
+}

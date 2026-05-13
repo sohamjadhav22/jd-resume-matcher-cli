@@ -1,0 +1,36 @@
+{
+  "query": "spring boot",
+  "location": "pune",
+  "matches": [
+    {
+      "id": "implementation-jitendra-patil-resume",
+      "name": "JITENDRA PATIL",
+      "score": 0.45243943074429954,
+      "city": "Pune"
+    },
+    {
+      "id": "shubham-yeole",
+      "name": "KRMsysten",
+      "score": 0.44880898751365644,
+      "city": "Pune"
+    },
+    {
+      "id": "nikhil-kumar",
+      "name": "NikhilKumar",
+      "score": 0.447900668513242,
+      "city": "Pune"
+    },
+    {
+      "id": "implementation-mayureshwar-shiwal-java-2-1",
+      "name": "Mayureshwar Shiwal",
+      "score": 0.4446454898309823,
+      "city": "Pune"
+    },
+    {
+      "id": "om-kinge-resume",
+      "name": "Om Kinge",
+      "score": 0.4436710323595104,
+      "city": "Pune"
+    }
+  ]
+}

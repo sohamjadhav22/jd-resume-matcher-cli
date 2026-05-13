@@ -1,0 +1,13 @@
+ingest_jds.py
+ingest_resumes.py
+init_chroma.py
+main.py
+match_resumes.py
+pyproject.toml
+search_resumes.py
+jd_resume_matcher_cli.egg-info/PKG-INFO
+jd_resume_matcher_cli.egg-info/SOURCES.txt
+jd_resume_matcher_cli.egg-info/dependency_links.txt
+jd_resume_matcher_cli.egg-info/entry_points.txt
+jd_resume_matcher_cli.egg-info/requires.txt
+jd_resume_matcher_cli.egg-info/top_level.txt

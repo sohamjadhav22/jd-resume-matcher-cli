@@ -1,0 +1,25 @@
+{
+  "collection": "resumes",
+  "stored_records": 200,
+  "processed_records": 200,
+  "skipped_files": [
+    {
+      "file_name": "ShreeVatsa Upadhya.pdf",
+      "reason": "No readable text found in PDF: data\\resumes\\ShreeVatsa Upadhya.pdf"
+    }
+  ],
+  "sample_record": {
+    "id": "abhay-badakh",
+    "metadata": {
+      "name": "ABHAY BADAKH",
+      "skills": "java, javascript, sql, mysql, git, spring boot, html, css",
+      "location": "Pune,Karvenagr,MH,India",
+      "email": "badakhabhay@gmail.com",
+      "phone": "+91-9322378959",
+      "city": "Pune",
+      "file_name": "Abhay Badakh.pdf",
+      "source_path": "D:\\jd-resume-matcher-cli\\data\\resumes\\Abhay Badakh.pdf"
+    },
+    "document_preview": "ABHAY BADAKH Pune,Karvenagr,MH,India +91-9322378959 | https://www.linkedin.com| /in/abhay-badakh-148b7b30a badakhabhay@g"
+  }
+}
